@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-teal: #0A6E7C;
+  --color-teal-dark: #085a66;
+  --color-gold: #D4A843;
+  --color-gold-light: #e6c778;
+  --color-cream: #FAF6EE;
+  --color-cream-dark: #f0e8d8;
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Nunito Sans', sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: #333;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
